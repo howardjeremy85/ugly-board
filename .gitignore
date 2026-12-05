@@ -1,0 +1,50 @@
+﻿# UGLYBOARD - local runtime data and development files
+
+# SQLite databases (including SQLite journal/WAL files)
+/data/*.sqlite
+/data/*.sqlite-*
+/data/*.db
+/data/*.db-*
+/data/*.sqlite3
+/data/*.sqlite3-*
+
+# Temporary databases produced during installation
+/data/install-*.tmp
+/data/*.tmp
+
+# Keep the data directory in Git without publishing its contents
+!/data/.gitkeep
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+*.local.php
+
+# Backups and database exports
+/backups/
+/backup/
+*.sql
+*.sql.gz
+*.sqlite.bak
+*.db.bak
+
+# Logs and temporary files
+/logs/
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Editor and operating-system clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dependencies and test/tool output (when introduced)
+/vendor/
+/coverage/
+/.phpunit.cache/

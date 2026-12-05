@@ -1,0 +1,13 @@
+UGLYBOARD 0.1.0 
+======================
+
+Planned Feature Line for Alpha 4
+
+Create Forums (Working)
+Edit Forums (Working)
+Delete Forums (Working)
+Forum Ordering (Working)
+ -- position field from database
+Forum Statistics (Partial)
+Visual Improvements (Not Started)
+Code Organization (Started)

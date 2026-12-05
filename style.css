@@ -1,0 +1,336 @@
+/*
+ * UglyBoard Alpha 4 stylesheet
+ *
+ * The original colors and table layout are still here.
+ * Just keeping the CSS together so it is easier to find things.
+ */
+
+/* 1. Page layout and basic elements */
+body {
+    background: #c0c0c0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #111;
+}
+
+.page {
+    width: 90%;
+    max-width: 1050px;
+    margin: 16px auto;
+    background: #ffffdd;
+    border: 2px solid #555;
+    padding: 15px;
+}
+
+h1 {
+    color: #000080;
+    margin: 0 0 6px;
+}
+
+h2 { color: #000080; }
+a { color: #0000cc; }
+a:visited { color: #660099; }
+
+/* 2. Basic tables and shared page parts */
+table {
+    background: #dceada;
+    border-color: #666;
+}
+
+th, td { border-color: #777; }
+td { vertical-align: top; }
+
+tr.tablehead,
+.tablehead {
+    background: #343e82;
+    color: #ffffff;
+}
+
+.tablehead td,
+.tablehead th {
+    background: #343e82;
+    color: #ffffff;
+}
+
+tr.tablehead a { color: white; }
+tr:not(.tablehead) { background: #dcead7; }
+tr:not(.tablehead):nth-child(odd) { background: #e2dcf1; }
+
+.links {
+    background: #e6e2ce;
+    padding: 7px;
+    border: 1px solid #888;
+}
+
+.footer {
+    font-size: 11px;
+    color: #555;
+    text-align: center;
+}
+
+.pages {
+    background: #ece7d9;
+    border: 1px solid #999;
+    padding: 6px 9px;
+}
+
+.pages a { padding: 0 3px; }
+.topic-nav { margin: 16px 0; }
+.error { color: #990000; font-weight: bold; }
+.bot-field { position: absolute; left: -10000px; top: auto; }
+
+/* 3. Form controls */
+input, select {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 3px;
+}
+
+input[type="text"],
+textarea {
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 6px;
+    border: 1px solid #999;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+textarea {
+    line-height: 1.5;
+}
+
+button {
+    padding: 5px 12px;
+    cursor: pointer;
+}
+
+/* 4. Forum index and topic lists */
+.forum-list {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #999;
+    margin-bottom: 12px;
+}
+
+.forum-list th {
+    background: #343e82;
+    color: white;
+    padding: 9px;
+    text-align: left;
+}
+
+.forum-list td {
+    padding: 10px;
+    border-bottom: 1px solid #b2b6b8;
+    vertical-align: middle;
+    background: #e3eaf2;
+}
+
+.forum-list tr:nth-child(odd) td { background: #e2ecd9; }
+
+.forum-list .forum-title,
+.forum-list .topic-title {
+    font-weight: bold;
+    color: #000080;
+}
+
+.forum-list .forum-description {
+    color: #444;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.forum-list .number {
+    text-align: center;
+    width: 65px;
+}
+
+.forum-list .last-post { font-size: 12px; width: 23%; }
+.forum-list .sticky { color: #7f4215; font-weight: bold; }
+.forum-list a:hover { text-decoration: underline; }
+
+.new-topic-link {
+    display: inline-block;
+    background: #dedede;
+    border: 1px solid #888;
+    padding: 6px 10px;
+    color: #000080;
+    text-decoration: none;
+}
+
+.new-topic-link:hover {
+    background: #e8e8e8;
+    text-decoration: underline;
+}
+
+/* 5. Topic page and reply form */
+.posttable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+    border: 1px solid #888;
+}
+
+.posttable .tablehead td {
+    background: #343e82;
+    color: #fff;
+    padding: 8px 10px;
+}
+
+.posttable .message {
+    background: #fffef5;
+    min-height: 70px;
+    padding: 12px 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.posttable .message a { color: #0000aa; }
+
+.post-reply-form {
+    border-top: 1px solid #b7b7a0;
+    padding-top: 12px;
+    margin-top: 15px;
+}
+
+.post-reply-form input { width: 220px; }
+
+.post-reply-form textarea {
+    width: 100%;
+    max-width: 650px;
+    min-height: 130px;
+}
+
+/* 6. New topic form */
+.posting-form {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    border: 1px solid #999;
+    margin-bottom: 12px;
+}
+
+.posting-form th {
+    background: #343e82;
+    color: white;
+    padding: 9px;
+    text-align: left;
+}
+
+.posting-form td {
+    padding: 10px;
+    border-bottom: 1px solid #b2b6b8;
+    background: #e3eaf2;
+    vertical-align: top;
+}
+
+.posting-form tr:nth-child(odd) td { background: #e2ecd9; }
+.posting-form .form-label { width: 26%; font-weight: bold; }
+
+.posting-form input[type="text"] {
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+.posting-form textarea {
+    width: 100%;
+    max-width: 650px;
+    height: 180px;
+    min-height: 180px;
+    box-sizing: border-box;
+}
+
+.posting-form .form-buttons { padding: 10px; }
+
+/* 7. Admin CP navigation and sections */
+.admin-nav {
+    background: #e6e2ce;
+    border: 1px solid #999;
+    padding: 8px;
+    margin-bottom: 15px;
+}
+
+.admin-nav a { margin-right: 12px; }
+.admin-section { margin-bottom: 20px; }
+
+.admin-section h3 {
+    color: #000080;
+    margin-bottom: 8px;
+}
+
+/* 8. Admin forms (settings and editing forums) */
+.admin-form {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #888;
+}
+
+.admin-form th {
+    background: #343e82;
+    color: white;
+    text-align: left;
+    padding: 9px;
+}
+
+.admin-form td {
+    padding: 10px;
+    border-bottom: 1px solid #a5abb0;
+    background: #e3eaf2;
+}
+
+.admin-form tr:nth-child(odd) td { background: #e2ecd9; }
+.admin-form .form-label { width: 30%; font-weight: bold; }
+.admin-form input { max-width: 100%; box-sizing: border-box; }
+
+.admin-form .form-buttons {
+    padding: 10px;
+    background: #dedede;
+}
+
+.admin-form button { padding: 5px 12px; }
+
+/* 9. Forum management list */
+.forum-management {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #777;
+}
+
+.forum-management th {
+    background: #343e82;
+    color: white;
+    padding: 9px;
+    text-align: left;
+}
+
+.forum-management td {
+    padding: 10px;
+    border-bottom: 1px solid #a5abb0;
+    background: #e3eaf2;
+}
+
+.forum-management tr:nth-child(even) td { background: #e2ecd9; }
+.forum-name { color: #000080; font-weight: bold; }
+.forum-actions { text-align: right; white-space: nowrap; }
+.forum-actions a { margin-left: 10px; }
+.forum-actions .delete { color: #990000; }
+
+/* 10. Delete forum confirmation */
+.delete-warning {
+    background: #fff0d5;
+    border: 1px solid #b98c59;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+.delete-warning strong { color: #873e18; }
+.delete-actions { margin-top: 12px; }
+.delete-actions button { color: #990000; font-weight: bold; }
+.delete-actions a { margin-left: 12px; }
+
+/* 11. Small screens */
+@media (max-width: 600px) {
+    .page { width: auto; margin: 5px; padding: 8px; }
+}
