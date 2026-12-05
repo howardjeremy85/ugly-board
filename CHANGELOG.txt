@@ -1,0 +1,23 @@
+UglyBoard 0.1.0 Alpha 4
+- Added Add/Delete/Edit Forum in the admin area.
+- Added function to make links in the post body clickable.
+- Design tweaks
+- Added in topic views
+
+UglyBoard 0.1.0 Alpha 3
+- Added new topic form and reply form
+- Added basic form validation, posting limits and simple spam prevention
+- Added topic lock/unlock, pin/unpin and deletion in Admin CP
+- Added Alpha 3 database upgrade and topic status labels
+- Kept the existing board settings and pagination
+
+UglyBoard 0.1.0 Alpha 2
+- Added topic and post pagination
+- Added last post to forum index and topic lists
+- Added next and previous topic links
+- Added topics and posts per page settings
+- Added upgrade.php for Alpha 1 databases
+- Changed some spacing in the tables
+
+UglyBoard 0.1.0 Alpha 1
+- First forum index, topic pages, installer, and basic board settings
